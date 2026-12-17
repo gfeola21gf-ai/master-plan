@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light">
+<title>Master Plan · il widget</title>
+<link rel="icon" href="icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;font-family:Geist,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#14171c;background:#f4f5f7}
+main{max-width:460px;margin:0 auto;padding:22px 18px 40px}
+h1{font-size:26px;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:#5f6570;margin:0 0 18px;font-size:15px;line-height:1.45}
+.home{border-radius:22px;padding:18px 14px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.home.dk{background:radial-gradient(120% 90% at 20% 0,#33406b 0,#151a2c 60%,#0b0d16 100%)}
+.home.lt{background:radial-gradient(120% 90% at 20% 0,#d7e4ff 0,#ece2f6 55%,#f7f1e8 100%)}
+.w{width:329px;max-width:100%;height:155px;border-radius:22px;padding:14px;display:flex;gap:12px;background:#fff;color:#14171c;box-shadow:0 6px 18px rgba(20,24,40,.14)}
+.dk .w{background:#17181c;color:#f2f3f5;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.l{width:86px;flex:none;display:flex;flex-direction:column}
+.gg{font-size:13px;font-weight:600;color:#1a66e0}.dk .gg{color:#6f9cff}
+.nn{font-size:40px;font-weight:700;line-height:1;letter-spacing:-.02em;margin-top:2px}
+.mm,.rest,.ct{font-size:11px;font-weight:500;color:#6b7280}.dk .mm,.dk .rest,.dk .ct{color:#9aa0aa}
+.rest{margin-top:auto}.ct{display:flex;align-items:center;gap:4px;font-weight:600;margin-top:4px}.ct svg{width:11px;height:11px}
+.r{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.hd{font-size:10px;font-weight:600;color:#6b7280;letter-spacing:.02em}.dk .hd{color:#9aa0aa}
+.p{display:flex;align-items:center;gap:7px;height:27px;border-radius:8px;padding:0 8px 0 0;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;background:color-mix(in srgb,var(--c) 20%,#fff)}
+.dk .p{background:color-mix(in srgb,var(--c) 32%,#17181c)}
+.p::before{content:"";flex:none;width:3px;height:16px;border-radius:2px;background:var(--c);margin-left:0}
+.p .h{font-variant-numeric:tabular-nums;font-size:12px;color:#6b7280;flex:none}.dk .p .h{color:#9aa0aa}
+.p .t{overflow:hidden;text-overflow:ellipsis}
+.p.now{background:var(--c);color:#fff}.p.now::before{background:#fff}.p.now .h{color:rgba(255,255,255,.85)}
+.more{font-size:11px;font-weight:600;color:#6b7280;padding-left:2px}
+.cap{font-size:12px;color:#fff;opacity:.75;margin:0}.lt .cap{color:#3c4350}
+.sw{display:flex;gap:6px;margin:12px 0 22px}.sw button{flex:1;border:1px solid #dfe2e7;background:#fff;border-radius:10px;padding:8px;font:600 13px Geist,system-ui;cursor:pointer;color:#3c4350}
+.sw button[aria-pressed=true]{background:#1b1f27;border-color:#1b1f27;color:#fff}
+ol{padding:0;margin:0;list-style:none;counter-reset:n}
+li{counter-increment:n;display:grid;grid-template-columns:28px 1fr;gap:10px;margin:0 0 16px;font-size:15px;line-height:1.45}
+li::before{content:counter(n);width:26px;height:26px;border-radius:50%;background:#1a66e0;color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+li b{font-weight:650}
+.btn{display:block;width:100%;border:0;border-radius:12px;background:#1a66e0;color:#fff;font:650 16px Geist,system-ui;padding:13px;margin:8px 0 4px;cursor:pointer}
+.ok{color:#1f9a6a;font-size:13px;font-weight:600;min-height:18px;margin:0}
+.nota{font-size:13px;color:#5f6570;line-height:1.5;border-top:1px solid #e3e5e9;padding-top:14px;margin-top:6px}
+a{color:#1a66e0}
+</style></head><body><main>
+<h1>Il widget di Master Plan</h1>
+<p class="sub">Sulla schermata Home: gli eventi di oggi che non sono ancora finiti. Finiti quelli, passa da solo a domani. Quello in corso è pieno di colore.</p>
+
+<div class="home dk" id="home">
+  <div class="w">
+    <div class="l"><span class="gg">sabato</span><span class="nn">12</span><span class="mm">dic 2026</span><span class="rest">ancora 3 oggi</span><span class="ct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13.5 6 5.5h12l2.5 8V19a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19z"/><path d="M3.5 13.5h4.8l1.3 2.4h4.8l1.3-2.4h4.8"/></svg>5 in Cattura</span></div>
+    <div class="r"><span class="hd">OGGI</span>
+      <div class="p now" style="--c:#4a68e0"><span class="h">15:00</span><span class="t">Fisica 2, esercizi</span></div>
+      <div class="p" style="--c:#ee7034"><span class="h">18:00</span><span class="t">Palestra</span></div>
+      <div class="p" style="--c:#e05a86"><span class="h">21:00</span><span class="t">Serie TV</span></div>
+    </div>
+  </div>
+  <p class="cap">Anteprima del widget medio (ci sono anche piccolo e grande).</p>
+</div>
+<div class="sw" role="group" aria-label="Sfondo dell'anteprima"><button data-s="dk" aria-pressed="true">iPhone scuro</button><button data-s="lt" aria-pressed="false">iPhone chiaro</button></div>
+
+<ol>
+  <li><span>Installa <b>Scriptable</b> dall'App Store (gratis).</span></li>
+  <li><span>Tocca qui sotto: lo script finisce negli appunti.<button class="btn" id="copia">Copia lo script</button><p class="ok" id="esito"></p></span></li>
+  <li><span>Apri Scriptable, tocca <b>+</b> in alto a destra e <b>incolla</b>. Tocca il titolo in alto e chiamalo <b>Master Plan</b>. Poi <b>Fine</b>.</span></li>
+  <li><span>Tocca lo script per aprirlo: ti chiede <b>email e password</b> del tuo account (solo la prima volta). Vedi l'anteprima.</span></li>
+  <li><span>Sulla Home tieni premuto su uno spazio vuoto → <b>Modifica</b> → <b>Aggiungi widget</b> → <b>Scriptable</b> → scegli la misura <b>media</b> → Aggiungi.</span></li>
+  <li><span>Tieni premuto il widget → <b>Modifica widget</b> → Script: <b>Master Plan</b>. Fatto.</span></li>
+</ol>
+<p class="nota">La password non viene salvata: Scriptable tiene solo un «gettone» nel Portachiavi dell'iPhone. Per staccarlo apri lo script e scegli «Esci». Il widget si aggiorna da solo (l'iPhone decide quando, di solito ogni 5-15 minuti); toccandolo si apre Master Plan.</p>
+</main>
+<script>
+// lo script si carica subito: su iPhone la copia negli appunti deve partire dentro il tocco
+let SCRIPT = "";
+fetch("widget.js", { cache: "no-store" }).then(r => r.text()).then(t => SCRIPT = t);
+document.getElementById("copia").onclick = async () => {
+  const e = document.getElementById("esito");
+  try {
+    if (!SCRIPT) throw new Error("non ancora caricato");
+    await navigator.clipboard.writeText(SCRIPT);
+    e.textContent = "Copiato. Ora apri Scriptable.";
+  } catch (err) { e.style.color = "#a8620a"; e.textContent = "Non sono riuscito a copiarlo: apri " + location.href.replace(/widget\.html.*/, "widget.js") + " e copialo a mano."; }
+};
+document.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
+  document.getElementById("home").className = "home " + b.dataset.s;
+  document.querySelectorAll("[data-s]").forEach(x => x.setAttribute("aria-pressed", x === b));
+});
+</script>
+</body></html>
